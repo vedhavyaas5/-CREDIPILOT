@@ -1,0 +1,172 @@
+.stress-lab {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(20, 30, 50, 0.86));
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.stress-header h3 {
+  margin: 0;
+  color: #93c5fd;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stress-header p {
+  margin: 8px 0 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.stress-layout {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 14px;
+}
+
+.stress-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.control-card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(100, 116, 139, 0.28);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.control-card label {
+  display: block;
+  font-size: 12px;
+  color: #cbd5e1;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.control-card input[type='range'] {
+  width: 100%;
+}
+
+.stress-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.metric-card {
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.metric-card span {
+  display: block;
+  font-size: 11px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.35px;
+}
+
+.metric-card strong {
+  display: block;
+  margin-top: 6px;
+  color: #10b981;
+  font-size: 18px;
+}
+
+.stress-status-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.status-chip {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.status-chip.approved {
+  background: rgba(16, 185, 129, 0.18);
+  color: #34d399;
+}
+
+.status-chip.flagged {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+.status-chip.rejected {
+  background: rgba(239, 68, 68, 0.18);
+  color: #f87171;
+}
+
+.status-chip.mini {
+  font-size: 10px;
+  padding: 4px 8px;
+}
+
+.impact-panel {
+  margin-top: 14px;
+  background: rgba(15, 23, 42, 0.62);
+  border: 1px solid rgba(100, 116, 139, 0.22);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.impact-panel h4 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.impact-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.impact-panel th,
+.impact-panel td {
+  text-align: left;
+  padding: 8px;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(100, 116, 139, 0.2);
+  color: #d1d5db;
+}
+
+.impact-panel th {
+  color: #93c5fd;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.stress-empty {
+  border: 1px dashed rgba(100, 116, 139, 0.4);
+  border-radius: 12px;
+  color: #94a3b8;
+  padding: 24px;
+  text-align: center;
+}
+
+@media (max-width: 1080px) {
+  .stress-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stress-controls,
+  .stress-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .stress-status-row {
+    flex-wrap: wrap;
+  }
+}
